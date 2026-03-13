@@ -1,0 +1,8 @@
+.fixed-img {
+    height: 220px;
+    width: 100%;
+    object-fit: contain;
+    background: #f8f9fa;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
